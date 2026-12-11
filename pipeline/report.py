@@ -20,6 +20,7 @@ def make_report():
     total, latest, magnitude = run_query(SUMMARY)[1][0]
     months = run_query(MONTHS)[1]
     labels = ", ".join(f'"{month}"' for month, _ in months)
+    highest = max(count for _, count in months)
     values = ", ".join(str(count) for _, count in months)
     return f"""# Estado de los datos
 
@@ -35,7 +36,7 @@ Este archivo se genera solo. No lo edites a mano.
 xychart-beta
     title "Sismos de magnitud 4 o más, últimos 12 meses"
     x-axis [{labels}]
-    y-axis "Sismos"
+    y-axis "Sismos" 0 --> {highest}
     bar [{values}]
 {FENCE}
 

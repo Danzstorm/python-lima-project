@@ -12,7 +12,7 @@ Este archivo se genera solo. No lo edites a mano.
 xychart-beta
     title "Sismos de magnitud 4 o más, últimos 12 meses"
     x-axis ["01/26", "02/26", "03/26", "04/26", "05/26", "06/26", "07/26", "08/26", "09/26", "10/26", "11/26", "12/26"]
-    y-axis "Sismos"
+    y-axis "Sismos" 0 --> 32
     bar [26, 19, 28, 27, 22, 17, 23, 29, 18, 25, 32, 5]
 ```
 
