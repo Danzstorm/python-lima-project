@@ -1,0 +1,32 @@
+[client]
+toolbarMode = "minimal"
+
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#a8321d"
+backgroundColor = "#efeae1"
+secondaryBackgroundColor = "#e3dbce"
+textColor = "#1e1b18"
+borderColor = "#cdc2b1"
+linkColor = "#a8321d"
+blueTextColor = "#1e1b18"
+blueBackgroundColor = "#e3dbce"
+redColor = "#a8321d"
+orangeColor = "#5f574e"
+baseRadius = "2px"
+font = "sans-serif"
+headingFont = "'Zilla Slab', Georgia, serif"
+headingFontSizes = ["2.25rem"]
+headingFontWeights = [600]
+metricValueFontSize = "1.35rem"
+
+[[theme.fontFaces]]
+family = "Zilla Slab"
+url = "app/static/zilla-slab-600.woff2"
+weight = 600

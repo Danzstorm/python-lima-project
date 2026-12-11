@@ -1,0 +1,27 @@
+[project]
+name = "seismic-agent"
+version = "0.1.0"
+description = "Teaching project: an AI agent that answers questions about earthquakes in Peru"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=2.0.1",
+    "langchain>=1.6.0",
+    "langchain-groq>=1.2.1",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
