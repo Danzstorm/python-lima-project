@@ -173,19 +173,20 @@ def year_bars(data):
 
 import streamlit as st
 
-from pipeline.database import DB_PATH
+from pipeline.database import RAW_CSV, refresh
 from pipeline.query import connect
 from web.charts import quake_map, year_bars
 from web.theme import show_figure
 ```
 
-**5. Cargar con caché.** La fecha del archivo es la clave: si la base cambia, la caché se renueva.
+**5. Cargar con caché.** La fecha del CSV es la clave: si llega uno nuevo, `refresh` reconstruye la base y la caché se renueva.
 
 ✍️ Escribir en `web/dashboard.py`:
 
 ```python
 @st.cache_data(show_spinner="Cargando sismos...")
-def load_data(modified_at):  # a new database file has a new date, so the cache refreshes
+def load_data(modified_at):  # a new CSV has a new date, so the cache refreshes
+    refresh()
     with connect() as con:
         return con.execute("SELECT * FROM earthquakes ORDER BY time_lima").df()
 ```
@@ -224,16 +225,13 @@ def show_numbers(data):
         st.metric("El más reciente", f"{latest['magnitude']:.1f} el {latest['time_lima']:%d/%m/%Y}")
 ```
 
-**8. Armar el panel.** Primero, los dos casos en que no hay nada que mostrar.
+**8. Armar el panel.** Primero, el caso en que no hay nada que mostrar.
 
 ✍️ Escribir en `web/dashboard.py`:
 
 ```python
 def show_dashboard():
-    if not DB_PATH.exists():
-        st.error("Falta la base de datos. Ejecuta: uv run python -m pipeline.database")
-        return
-    data = show_filters(load_data(DB_PATH.stat().st_mtime))
+    data = show_filters(load_data(RAW_CSV.stat().st_mtime))
     if data.empty:
         st.info("Ningún sismo cumple con esos filtros.")
         return

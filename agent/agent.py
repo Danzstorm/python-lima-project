@@ -18,7 +18,7 @@ load_dotenv()
 # Small limits, because Groq counts tokens per minute.
 DEFAULT_MODEL = "openai/gpt-oss-20b"
 MAX_ANSWER_TOKENS = 1024
-MAX_MODEL_CALLS = 5
+MAX_MODEL_CALLS = 6
 MAX_HISTORY_MESSAGES = 4
 MAX_HISTORY_CHARS = 800
 
@@ -28,6 +28,7 @@ Eres un analista de sismos. Respondes en español, de forma breve y clara.
 Tabla DuckDB earthquakes (histórica, para query_catalog y make_chart):
 - id, place: texto
 - time_utc, time_lima: TIMESTAMP (usa time_lima para fechas)
+- year, decade: BIGINT, hora de Lima; agrupa con ellas (decade: 1960, 1970...)
 - latitude, longitude, depth_km, magnitude: DOUBLE
 - depth_class: 'shallow' (<70 km), 'intermediate' (70-300), 'deep' (>300)
 - reference_country: 'Peru', 'Ecuador', 'Chile', 'Bolivia', 'Brazil',
@@ -37,6 +38,8 @@ Reglas:
 - Toda cifra debe salir de una herramienta. Nunca inventes datos.
 - Para lo ocurrido en los últimos días usa recent_earthquakes; para el resto, el histórico.
 - Prefiere contar y agrupar en SQL en lugar de pedir muchas filas.
+- Para un gráfico llama directamente a make_chart; la app lo muestra sola, no insertes imágenes.
+- "Cerca" es 300 km y "fuerte" es magnitud 6 o más, salvo que digan otra cosa; acláralo.
 - Si una herramienta devuelve ERROR, corrige e intenta de nuevo, o explica el problema.
 - Nunca predigas sismos: nadie puede. Dilo si te lo piden.
 - Límites del histórico (menciónalos cuando afecten la respuesta): USGS, magnitud

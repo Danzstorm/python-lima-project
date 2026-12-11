@@ -1,10 +1,11 @@
 import csv
+import os
 from datetime import datetime
 
 import duckdb
 import pytest
 
-from pipeline import database, ingest
+from pipeline import database, ingest, report
 
 COLUMNS = ["id", "time", "updated", "latitude", "longitude", "depth", "mag", "place", "type"]
 
@@ -94,3 +95,30 @@ def test_failed_build_keeps_previous_database(tmp_path):
     with pytest.raises(ValueError):
         database.build(tmp_path / "raw.csv", path)
     assert path.read_text() == "previous"
+
+
+@pytest.mark.parametrize(
+    "time, expected", [("2026-06-01T12:00:00Z", (2026, 2020)), ("2020-01-01T03:00:00Z", (2019, 2010))]
+)
+def test_year_and_decade_use_lima_time_and_never_round_up(tmp_path, time, expected):
+    con = load(tmp_path, quake(time=time))
+    assert con.execute("SELECT year, decade FROM earthquakes").fetchone() == expected
+
+
+def test_refresh_rebuilds_only_when_needed(monkeypatch, tmp_path):
+    builds = []
+    db = tmp_path / "earthquakes.duckdb"
+    monkeypatch.setattr(database, "DB_PATH", db)
+    monkeypatch.setattr(database, "build", lambda: builds.append(1))
+    database.refresh()  # no database yet
+    db.write_text("new")
+    database.refresh()  # newer than the CSV
+    os.utime(db, (0, 0))
+    database.refresh()  # older than the CSV
+    assert len(builds) == 2
+
+
+def test_report_shows_the_data():
+    text = report.make_report()
+    assert "Sismos en la base" in text
+    assert "xychart-beta" in text

@@ -12,6 +12,7 @@ LESSONS = {
     "03-web.md": ["web/theme.py", "web/charts.py", "web/dashboard.py"],
     "04-agente.md": ["agent/tools.py", "agent/agent.py"],
     "05-chat.md": ["web/chat.py", "app.py"],
+    "06-automatizacion.md": ["pipeline/report.py"],
 }
 # Code after a "provisional" mark is thrown away later, so only its syntax is checked.
 FENCE = re.compile(r"^(<!-- provisional -->\n)?```python\n(.*?)^```$", re.DOTALL | re.MULTILINE)
@@ -30,6 +31,13 @@ def test_lesson_rebuilds_the_files(lesson, files):
     for mark, code in FENCE.findall(text):
         if mark:
             compile(code, lesson, "exec")
+
+
+def test_automation_lesson_matches_the_workflow():
+    text = (ROOT / "docs" / "06-automatizacion.md").read_text(encoding="utf-8")
+    lesson = "\n".join(re.findall(r"```yaml\n(.*?)^```$", text, re.DOTALL | re.MULTILINE))
+    workflow = ROOT / ".github" / "workflows" / "actualizar-sismos.yml"
+    assert code_lines(lesson) == code_lines(workflow.read_text(encoding="utf-8"))
 
 
 def test_links_point_to_existing_files():

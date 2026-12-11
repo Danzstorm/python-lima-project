@@ -218,4 +218,4 @@ Cómo revisar la respuesta:
 
 Haz una pregunta, pulsa **Borrar conversación** y pregunta «¿y el segundo?». ¿Qué responde y por qué?
 
-Siguiente: [06. Cierre y retos](06-cierre.md)
+Siguiente: [06. Automatizar la ingesta](06-automatizacion.md)

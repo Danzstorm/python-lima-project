@@ -1,4 +1,4 @@
-# 06. Cierre y retos
+# 07. Cierre y retos
 
 **Objetivo:** explicar el proyecto con tus palabras y hacerlo crecer.
 
@@ -9,6 +9,7 @@
 | Obtener | `pipeline/ingest.py` | Nunca destruyas un dato bueno por una descarga mala |
 | Limpiar | `pipeline/database.py` | Si un dato incumple una regla, detente |
 | Proteger | `pipeline/query.py` | Da el mínimo permiso necesario |
+| Automatizar | `.github/workflows/` | Lo repetitivo lo hace la máquina; tú pones los controles |
 | Mostrar | `web/` | Cuenta también los límites del dato |
 | Actuar | `agent/tools.py` | La IA pide; tu código pone los límites |
 | Razonar | `agent/agent.py` | La IA propone; tú verificas |

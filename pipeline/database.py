@@ -22,6 +22,8 @@ SELECT
     id,
     CAST(time AS TIMESTAMPTZ) AT TIME ZONE 'UTC'          AS time_utc,
     CAST(time AS TIMESTAMPTZ) AT TIME ZONE 'America/Lima' AS time_lima,
+    year(time_lima)           AS year,
+    year(time_lima) // 10 * 10 AS decade,
     CAST(latitude AS DOUBLE)  AS latitude,
     CAST(longitude AS DOUBLE) AS longitude,
     CAST(depth AS DOUBLE)     AS depth_km,
@@ -83,6 +85,13 @@ def build(csv_path=RAW_CSV, db_path=DB_PATH):
         total = con.execute("SELECT count(*) FROM earthquakes").fetchone()[0]
     os.replace(temp, db_path)
     return total
+
+
+def refresh():
+    """Rebuild when the data or this file is newer, such as after a git pull."""
+    newest = max(RAW_CSV.stat().st_mtime, Path(__file__).stat().st_mtime)
+    if not DB_PATH.exists() or DB_PATH.stat().st_mtime < newest:
+        build()
 
 
 if __name__ == "__main__":

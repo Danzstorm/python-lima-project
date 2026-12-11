@@ -4,7 +4,7 @@ import pytest
 from streamlit.testing.v1 import AppTest
 
 from agent import agent
-from web import chat, dashboard
+from web import chat
 
 APP = str(Path(__file__).parent.parent / "app.py")
 
@@ -39,11 +39,6 @@ def test_empty_result_shows_a_message():
     app.slider[1].set_value(8.0).run()
     assert not app.exception
     assert any("Ningún sismo" in info.value for info in app.info)
-
-
-def test_missing_database_shows_the_command(monkeypatch, tmp_path):
-    monkeypatch.setattr(dashboard, "DB_PATH", tmp_path / "none.duckdb")
-    assert "pipeline.database" in run().error[0].value
 
 
 def test_chat_without_key_explains_the_setup():

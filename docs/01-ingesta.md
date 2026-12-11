@@ -31,7 +31,7 @@ API_URL = "https://earthquake.usgs.gov/fdsnws/event/1/query"
 RAW_CSV = Path(__file__).parent.parent / "data" / "raw" / "earthquakes.csv"
 FIRST_YEAR = 1960
 YEARS_PER_REQUEST = 10
-MIN_EXPECTED_ROWS = 10_000
+MIN_EXPECTED_ROWS = 12_000
 ```
 
 **2. Dónde buscar.** El rectángulo encierra al Perú, pero también partes de los países vecinos.

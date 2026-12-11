@@ -1,0 +1,44 @@
+name: Actualizar sismos
+
+on:
+  schedule:
+    - cron: "17 10 * * *" # todos los días a las 5:17 a. m. de Lima (10:17 UTC)
+  workflow_dispatch: # también a mano, con un botón
+
+permissions:
+  contents: write # para guardar los datos nuevos en el repositorio
+
+concurrency: ingesta # nunca dos a la vez
+
+jobs:
+  ingesta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: uv sync --frozen
+
+      - name: 1. Descargar del USGS
+        run: uv run python -m pipeline.ingest
+      - name: 2. Construir la base y validar
+        run: uv run python -m pipeline.database
+      - name: 3. Ejecutar las pruebas
+        run: uv run pytest -q
+      - name: 4. Actualizar el informe
+        run: |
+          uv run python -m pipeline.report
+          cat docs/estado.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 5. Guardar solo si hubo cambios
+        run: |
+          git add data/raw/earthquakes.csv docs/estado.md
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(data): update earthquakes"
+          git pull --rebase
+          git push

@@ -26,7 +26,21 @@ Los datos se ven sin clave ni internet. Para activar el agente:
    - macOS y Linux: `cp .env.example .env`
 3. Pega la clave en `.env` y reinicia la aplicación.
 
-Para actualizar los sismos, ejecuta `uv run python -m pipeline.ingest` y vuelve a construir la base. Pruebas, sin internet ni clave: `uv run pytest`.
+Los sismos se actualizan solos cada día: haz `git pull` para traerlos. La aplicación reconstruye la base cuando llegan datos nuevos. Para actualizarlos a mano, ejecuta `uv run python -m pipeline.ingest`. Pruebas, sin internet ni clave: `uv run pytest`.
+
+## Cómo funciona
+
+```mermaid
+flowchart LR
+    usgs[("USGS")] -->|"cada día"| ingest["Ingesta automática"] --> db[("DuckDB")]
+    db --> panel["Panel de datos"]
+    db --> tools["Herramientas"]
+    usgs -->|"en vivo"| tools
+    tools <--> agente["Agente<br/>LangChain + Groq"] <--> chat["Chat"]
+```
+
+- [Estado actual de los datos](docs/estado.md)
+- [Cómo funciona la ingesta automática](docs/06-automatizacion.md)
 
 ## Estructura
 
@@ -34,6 +48,8 @@ Para actualizar los sismos, ejecuta `uv run python -m pipeline.ingest` y vuelve 
 pipeline/   ingest.py (USGS -> CSV)  ->  database.py (CSV -> DuckDB)  ->  query.py (consultas seguras)
 agent/      tools.py (cuatro herramientas)  ->  agent.py (modelo e instrucciones)
 web/        theme.py, charts.py  ->  dashboard.py (datos) y chat.py (conversación)
+            report.py (informe del estado de los datos)
+.github/    la tarea diaria que actualiza los sismos
 app.py      une el chat y los datos en una pantalla
 data/       el CSV descargado y el contorno del mapa
 docs/       las lecciones
@@ -52,7 +68,8 @@ tests/      las pruebas
 | [03. El panel de datos](docs/03-web.md) | `web/` y `app.py` |
 | [04. El agente](docs/04-agente.md) | `agent/` |
 | [05. El chat](docs/05-chat.md) | `web/chat.py` |
-| [06. Cierre y retos](docs/06-cierre.md) | Ideas para seguir |
+| [06. Automatizar la ingesta](docs/06-automatizacion.md) | La tarea diaria |
+| [07. Cierre y retos](docs/07-cierre.md) | Ideas para seguir |
 
 ## Límites
 
