@@ -12076,5 +12076,6 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-04T06:34:55.847Z,-16.7595,-69.6496,209.674,4.4,mb,29,115,0.842,0.95,us,us6000ufka,2026-12-04T07:15:57.040Z,"7 km ESE of Mazo Cruz, Peru",earthquake,8.72,4.51,0.19,11,reviewed,us,us
 2026-12-05T09:12:04.082Z,-1.7296,-78.1291,150.264,4.5,mb,56,68,0.257,0.9,us,us6000ufwi,2026-12-12T07:53:23.040Z,"18 km W of Palora, Ecuador",earthquake,8.1,6.56,0.049,122,reviewed,us,us
 2026-12-05T21:55:39.475Z,-8.0127,-75.459,10,4.7,mb,45,121,4.178,0.84,us,us6000ug04,2026-12-06T00:03:37.040Z,"88 km NW of Campo Verde, Peru",earthquake,9.99,1.885,0.082,45,reviewed,us,us
-2026-12-08T00:01:07.511Z,-18.1911,-71.0779,54.509,4.4,mb,25,152,0.722,0.75,us,us6000ugwf,2026-12-08T23:06:41.040Z,"65 km WSW of Las Yaras, Peru",earthquake,3.32,8.482,0.12,20,reviewed,us,us
+2026-12-08T00:01:08.143Z,-18.2108,-71.0131,62.236,4.4,mb,28,142,0.657,0.64,us,us6000ugwf,2026-12-15T22:47:39.040Z,"61 km SW of Las Yaras, Peru",earthquake,6.61,5.976,0.12,20,reviewed,us,us
 2026-12-10T13:16:31.602Z,-3.3682,-77.5909,10,4.9,mb,47,92,1.89,0.54,us,us6000uhgr,2026-12-10T14:15:12.040Z,"110 km E of Gualaquiza, Ecuador",earthquake,8.18,1.693,0.035,261,reviewed,us,us
+2026-12-16T02:43:53.043Z,-8.4169,-80.2337,35,4.5,mb,32,151,4.84,0.8,us,us7000u6gr,2026-12-16T03:03:13.040Z,"120 km WSW of Santiago de Cao, Peru",earthquake,6.67,1.926,0.105,27,reviewed,us,us
