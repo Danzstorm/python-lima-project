@@ -12064,7 +12064,7 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-11-17T18:50:40.426Z,-16.5943,-71.2665,145.383,4.1,mb,24,146,1.975,0.71,us,us7000tyu4,2026-12-07T18:01:55.040Z,"9 km WNW of Puquina, Peru",earthquake,9.68,8.999,0.174,9,reviewed,us,us
 2026-11-18T06:07:41.331Z,-15.1217,-75.9582,13,5.9,mww,116,89,3.231,1.06,us,us7000tyy8,2026-12-07T14:22:42.880Z,"89 km WNW of San Juan, Peru",earthquake,8.52,1.783,0.046,45,reviewed,us,us
 2026-11-19T05:49:26.968Z,-2.4005,-79.7914,74.296,4.8,mww,80,125,0.318,1.01,us,us6000uby4,2026-12-03T06:25:59.040Z,"24 km SSE of Guayaquil, Ecuador",earthquake,4.18,5.386,0.083,14,reviewed,us,us
-2026-11-19T09:08:13.359Z,-15.3841,-76.0248,10,4.7,mb,37,160,3.468,1.23,us,us6000ubyt,2026-11-19T10:58:51.040Z,"92 km W of San Juan, Peru",earthquake,9.94,1.951,0.108,26,reviewed,us,us
+2026-11-19T09:08:13.387Z,-15.3852,-76.0154,10,4.6,mb,46,148,3.471,1.19,us,us6000ubyt,2026-12-16T07:26:34.040Z,"91 km W of San Juan, Peru",earthquake,8.94,1.751,0.097,32,reviewed,us,us
 2026-11-21T00:09:21.821Z,-10.837,-75.9419,125,6.7,mww,181,48,1.445,0.8,us,us6000ucfm,2026-12-14T00:19:08.984Z,"13 km NE of Carhuamayo, Peru",earthquake,8.57,1.894,0.028,124,reviewed,us,us
 2026-11-21T05:12:04.522Z,-10.9065,-76.0128,107.242,4.9,mb,63,86,1.348,0.6,us,us6000uchd,2026-11-29T07:16:23.040Z,"2 km ENE of Carhuamayo, Peru",earthquake,7.07,7.668,0.033,285,reviewed,us,us
 2026-11-22T05:09:55.892Z,-7.8811,-74.4982,145.659,4.2,mb,27,110,4.689,0.45,us,us6000ucqn,2026-12-04T08:16:23.040Z,"55 km N of Pucallpa, Peru",earthquake,8.07,8.713,0.1,28,reviewed,us,us
