@@ -12070,7 +12070,7 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-11-22T05:09:55.892Z,-7.8811,-74.4982,145.659,4.2,mb,27,110,4.689,0.45,us,us6000ucqn,2026-12-04T08:16:23.040Z,"55 km N of Pucallpa, Peru",earthquake,8.07,8.713,0.1,28,reviewed,us,us
 2026-11-22T05:51:59.601Z,-10.8158,-75.9789,118.021,5,mww,71,87,1.44,0.79,us,us6000ucqu,2026-12-04T08:33:10.040Z,"12 km NNE of Carhuamayo, Peru",earthquake,11.2,7.443,0.093,11,reviewed,us,us
 2026-11-22T21:35:30.985Z,-10.9016,-75.9992,113.747,5.4,mb,82,79,1.359,0.47,us,us6000ucuf,2026-11-30T23:24:20.134Z,"4 km ENE of Carhuamayo, Peru",earthquake,11.29,6.048,0.023,659,reviewed,us,us
-2026-11-24T22:36:30.355Z,-15.3841,-75.766,10,4.5,mb,18,157,3.534,0.51,us,us6000udcc,2026-11-25T04:49:51.040Z,"64 km W of San Juan, Peru",earthquake,14.14,1.946,0.118,21,reviewed,us,us
+2026-11-24T22:36:31.108Z,-15.3309,-75.6467,10,4.5,mb,24,139,3.52,0.48,us,us6000udcc,2026-12-16T23:35:35.040Z,"52 km W of San Juan, Peru",earthquake,10.26,1.916,0.11,24,reviewed,us,us
 2026-11-28T02:55:35.518Z,-18.9405,-70.2981,79.547,4.6,mb,35,142,0.568,0.95,us,us6000ue1k,2026-12-12T01:30:56.040Z,"27 km NNW of Cuya, Chile",earthquake,5.28,6.873,0.119,21,reviewed,us,us
 2026-12-01T01:31:58.936Z,-18.9213,-69.0538,128.8,4.6,mb,47,77,0.725,0.9,us,us6000uepy,2026-12-01T01:45:27.040Z,"58 km NE of Camiña, Chile",earthquake,5.35,4.793,0.055,98,reviewed,us,us
 2026-12-04T06:34:55.847Z,-16.7595,-69.6496,209.674,4.4,mb,29,115,0.842,0.95,us,us6000ufka,2026-12-04T07:15:57.040Z,"7 km ESE of Mazo Cruz, Peru",earthquake,8.72,4.51,0.19,11,reviewed,us,us
@@ -12079,3 +12079,4 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-08T00:01:08.143Z,-18.2108,-71.0131,62.236,4.4,mb,28,142,0.657,0.64,us,us6000ugwf,2026-12-15T22:47:39.040Z,"61 km SW of Las Yaras, Peru",earthquake,6.61,5.976,0.12,20,reviewed,us,us
 2026-12-10T13:16:31.602Z,-3.3682,-77.5909,10,4.9,mb,47,92,1.89,0.54,us,us6000uhgr,2026-12-10T14:15:12.040Z,"110 km E of Gualaquiza, Ecuador",earthquake,8.18,1.693,0.035,261,reviewed,us,us
 2026-12-16T02:43:53.043Z,-8.4169,-80.2337,35,4.5,mb,32,151,4.84,0.8,us,us7000u6gr,2026-12-16T03:03:13.040Z,"120 km WSW of Santiago de Cao, Peru",earthquake,6.67,1.926,0.105,27,reviewed,us,us
+2026-12-17T05:27:34.254Z,-19.212,-69.1299,117.373,4.3,mb,35,84,0.924,0.96,us,us7000u6r1,2026-12-17T06:45:08.040Z,"33 km ENE of Camiña, Chile",earthquake,5.83,6.264,0.102,27,reviewed,us,us
