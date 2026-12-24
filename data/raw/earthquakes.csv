@@ -12082,3 +12082,5 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-17T05:27:34.254Z,-19.212,-69.1299,117.373,4.3,mb,35,84,0.924,0.96,us,us7000u6r1,2026-12-17T06:45:08.040Z,"33 km ENE of Camiña, Chile",earthquake,5.83,6.264,0.102,27,reviewed,us,us
 2026-12-21T04:08:12.710Z,-15.9571,-71.9557,119.902,4.2,mb,24,129,2.853,1.05,us,us7000u7iy,2026-12-21T04:26:51.040Z,"8 km NE of Lluta, Peru",earthquake,9.25,11.296,0.124,18,reviewed,us,us
 2026-12-21T18:13:29.933Z,-5.1927,-78.5653,10,4.3,mb,31,137,2.216,0.61,us,us7000u7pb,2026-12-21T18:59:33.040Z,"48 km NNW of La Peca, Peru",earthquake,9.3,1.905,0.107,25,reviewed,us,us
+2026-12-24T07:40:46.161Z,-10.7401,-73.6635,121.268,4.5,mb,41,76,3.354,0.75,us,us7000u8ac,2026-12-24T08:25:27.040Z,"83 km ENE of Puerto Ocopa, Peru",earthquake,11.04,8.782,0.078,48,reviewed,us,us
+2026-12-24T07:55:11.495Z,-19.283,-70.1776,56.611,4.1,mb,21,154,0.92,0.8,us,us7000u8ad,2026-12-24T08:32:20.040Z,"13 km S of Cuya, Chile",earthquake,3.54,12.583,0.157,11,reviewed,us,us
