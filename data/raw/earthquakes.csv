@@ -12073,7 +12073,7 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-11-24T22:36:31.108Z,-15.3309,-75.6467,10,4.5,mb,24,139,3.52,0.48,us,us6000udcc,2026-12-16T23:35:35.040Z,"52 km W of San Juan, Peru",earthquake,10.26,1.916,0.11,24,reviewed,us,us
 2026-11-28T02:55:35.518Z,-18.9405,-70.2981,79.547,4.6,mb,35,142,0.568,0.95,us,us6000ue1k,2026-12-12T01:30:56.040Z,"27 km NNW of Cuya, Chile",earthquake,5.28,6.873,0.119,21,reviewed,us,us
 2026-12-01T01:31:58.997Z,-18.9274,-69.0635,125.871,4.6,mb,92,77,0.724,0.93,us,us6000uepy,2026-12-22T06:30:16.040Z,"57 km NE of Camiña, Chile",earthquake,5.7,5.647,0.06,82,reviewed,us,us
-2026-12-04T06:34:55.847Z,-16.7595,-69.6496,209.674,4.4,mb,29,115,0.842,0.95,us,us6000ufka,2026-12-04T07:15:57.040Z,"7 km ESE of Mazo Cruz, Peru",earthquake,8.72,4.51,0.19,11,reviewed,us,us
+2026-12-04T06:34:55.498Z,-16.7245,-69.6151,204.924,4.5,mb,30,115,0.87,1.23,us,us6000ufka,2026-12-29T14:03:17.040Z,"10 km E of Mazo Cruz, Peru",earthquake,9.2,9.073,0.18,12,reviewed,us,us
 2026-12-05T09:12:04.082Z,-1.7296,-78.1291,150.264,4.5,mb,56,68,0.257,0.9,us,us6000ufwi,2026-12-12T07:53:23.040Z,"18 km W of Palora, Ecuador",earthquake,8.1,6.56,0.049,122,reviewed,us,us
 2026-12-05T21:55:39.330Z,-7.9907,-75.535,10,4.7,mb,50,122,4.175,0.74,us,us6000ug04,2026-12-20T02:44:28.040Z,"92 km SW of Contamana, Peru",earthquake,9.98,1.878,0.078,49,reviewed,us,us
 2026-12-08T00:01:08.143Z,-18.2108,-71.0131,62.236,4.4,mb,28,142,0.657,0.64,us,us6000ugwf,2026-12-15T22:47:39.040Z,"61 km SW of Las Yaras, Peru",earthquake,6.61,5.976,0.12,20,reviewed,us,us
